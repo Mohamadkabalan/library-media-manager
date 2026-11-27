@@ -1,5 +1,7 @@
 # 📚🎬 AI-Powered Library & Media Management System
 
+> **Note:** this repository is an earlier copy of [aspire](https://github.com/Mohamadkabalan/aspire), which is the maintained version. It has real embedding-based semantic search, tests and CI. The semantic search described below is a keyword-similarity placeholder in this copy.
+
 A modern, full-featured **Laravel 12 + MySQL** application that combines:
 
 * 📚 **Library Management System (Version 1)**
